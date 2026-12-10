@@ -1,5 +1,7 @@
 # Day-ahead electricity demand in Germany
 
+**[Watch the launch video](https://ritikk079.github.io/assets/video/power.mp4)**
+
 Can a model forecast tomorrow's electricity demand better than the official forecast published on [SMARD](https://www.smard.de)? I compared LightGBM and Amazon's pretrained [Chronos-2](https://huggingface.co/amazon/chronos-2) on 365 days of hourly data, from 10 December 2025 to 9 December 2026.
 
 ## Results

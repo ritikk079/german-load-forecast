@@ -1,0 +1,5 @@
+How much power will Germany need tomorrow? I tested day-ahead forecasts over 365 days.
+
+Chronos-2 with a calendar had a 2.97% average error, LightGBM 3.45% and the official SMARD forecast 4.05%. The official one may use different information, and on the 9 public holidays Chronos-2 did worse than both.
+
+github.com/ritikk079/german-load-forecast
