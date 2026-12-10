@@ -1,0 +1,8 @@
+chronos-forecasting>=2.0
+lightgbm
+pandas
+numpy
+matplotlib
+python-dateutil
+torch
+notebook

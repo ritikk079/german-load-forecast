@@ -1,0 +1,6 @@
+model,MAE_MWh,MAPE_pct
+chronos_calendar,1570.0,2.97
+chronos,1676.0,3.2
+lightgbm,1840.0,3.45
+official,2160.0,4.05
+last_week,2831.0,5.32
